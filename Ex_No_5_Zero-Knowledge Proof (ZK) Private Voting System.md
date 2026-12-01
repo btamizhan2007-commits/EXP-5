@@ -59,21 +59,20 @@ contract ZKVoting {
 # Expected Output:
 Voters commit their votes privately.
 
-
 When revealed, the contract verifies correctness but keeps votes anonymous.
 
-
 Final result is publicly verifiable without exposing individual votes.
-
-
 
 # High-Level Overview:
 Uses ZKPs to ensure anonymous and fair elections.
 
-
 Prevents vote tampering while maintaining voter privacy.
 
-
 Mimics real-world ZK voting applications in governance and DAOs.
+# output:
+<img width="1912" height="960" alt="image" src="https://github.com/user-attachments/assets/d4fbff88-0960-4250-b572-6f977ca8408a" />
+
+<img width="1917" height="958" alt="image" src="https://github.com/user-attachments/assets/80f2dd8e-8242-4abd-8ffd-2bb2e446e2d5" />
 
 # RESULT: 
+Thus a fully private and transparent voting system using Zero-Knowledge Proofs (ZKPs) has been implemented.
